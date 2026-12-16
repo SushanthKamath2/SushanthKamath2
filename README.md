@@ -58,26 +58,22 @@ Currently, I am expanding my knowledge in:
 
 ## 🚀 Featured Projects
 
-### 1. Digital Motor Driver Using VHDL
-- PWM controller implementation
-- SPI communication interface
-- Digital control logic
-- Functional simulation using QuestaSim
+### 1. Semiconductor Device Simulation using Python
 
-### 2. SPI Protocol Verification
-- SPI communication verification
-- VHDL testbench development
-- Simulation and debugging
-- Timing and functional verification
+[View Project on GitHub](https://github.com/SushanthKamath2/semiconductor-device-simulation)
 
-### 3. ASIC Design and Optimization
-- Hardware design exploration
-- RTL optimization concepts
-- Digital hardware architecture
+- Silicon PN-junction diode I-V characteristics
+- Temperature-dependent diode simulation
+- Depletion width analysis under reverse bias
+- Semiconductor physics calculations
+- Automated testing with Python
 
-*Project repositories will be added as the implementations are documented and published.*
+**Technologies:** Python, NumPy, Matplotlib, Git
 
 ---
+
+*More semiconductor and hardware engineering projects coming soon.*
+
 
 ## 🎯 Career Interests
 
